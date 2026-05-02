@@ -2,7 +2,7 @@ package isunique
 
 import "testing"
 
-func TestMain(t *testing.T) {
+func TestIsUnique(t *testing.T) {
 	if !IsUnique("abcde") {
 		t.Fatal("'abcde' Debe ser true")
 	}
