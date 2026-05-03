@@ -6,7 +6,7 @@ import (
 
 func TwoSum(nums []int, target int) ([]int, error) {
 	if len(nums) < 2 {
-		return []int{}, errors.New("El array debe tener mas de dos datos")
+		return []int{}, errors.New("El array debe tener mas de un dato")
 	}
 
 	compMap := map[int]int{}
